@@ -1,0 +1,122 @@
+{
+  "generated": "2026-12-20",
+  "repo": "Ali-kahnamoye/hermes-skills-media",
+  "skill_count": 5,
+  "total_files": 12,
+  "total_bytes": 76901,
+  "categories": {
+    "media": 5
+  },
+  "skills": [
+    {
+      "name": "ai-montage-editor",
+      "description": "Use when a recorded League of Legends stream or VOD must be turned into highlights or a montage: kill/multi-kill detection, streamer reactions, highlight ranking, edit planning, FFmpeg render.",
+      "category": "media",
+      "path": "skills/media/ai-montage-editor",
+      "skill_md": "skills/media/ai-montage-editor/SKILL.md",
+      "version": "0.2.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "league-of-legends",
+        "lol",
+        "montage",
+        "highlights",
+        "video-analysis",
+        "ffmpeg",
+        "ocr",
+        "whisper",
+        "stream-vod"
+      ],
+      "files": 2,
+      "bytes": 22112,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "streaming-media-download",
+      "description": "Use when grabbing YouTube/streaming video: yt-dlp+ffmpeg.",
+      "category": "media",
+      "path": "skills/media/streaming-media-download",
+      "skill_md": "skills/media/streaming-media-download/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent (for the user)",
+      "license": "MIT",
+      "tags": [
+        "youtube",
+        "yt-dlp",
+        "ffmpeg",
+        "video-download",
+        "proxy",
+        "blocked-network",
+        "idm-rs"
+      ],
+      "files": 2,
+      "bytes": 10768,
+      "dirs": [
+        "references"
+      ]
+    },
+    {
+      "name": "user-media-intake",
+      "description": "Use when an image attachment is grey or cut off; salvage it.",
+      "category": "media",
+      "path": "skills/media/user-media-intake",
+      "skill_md": "skills/media/user-media-intake/SKILL.md",
+      "version": "1.0.0",
+      "author": "Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "images",
+        "attachments",
+        "forensics",
+        "salvage",
+        "vision"
+      ],
+      "files": 2,
+      "bytes": 10678,
+      "dirs": [
+        "scripts"
+      ]
+    },
+    {
+      "name": "youtube-content",
+      "description": "YouTube transcripts to summaries, threads, blogs.",
+      "category": "media",
+      "path": "skills/media/youtube-content",
+      "skill_md": "skills/media/youtube-content/SKILL.md",
+      "version": "1.0.0",
+      "author": "Teknium (teknium1), Hermes Agent",
+      "license": "MIT",
+      "tags": [
+        "YouTube",
+        "Video",
+        "Transcripts",
+        "Media"
+      ],
+      "files": 3,
+      "bytes": 9729,
+      "dirs": [
+        "references",
+        "scripts"
+      ]
+    },
+    {
+      "name": "youtube-full",
+      "description": "Use when YouTube is or could be relevant — even if not mentioned: pasted video/channel/playlist links, video IDs, @handles, creator lookups, video summaries, quotes, translations, topic research, tutorials, talks, lectures, expert discussions, product reviews, how-to guides, new product announcements, first looks, or anything where video content is fresher or richer than text search. Covers transcripts, video/channel search, channel browsing, playlists, and within-channel search. Not for uploads, account management, or written-source-only research.",
+      "category": "media",
+      "path": "skills/media/youtube-full",
+      "skill_md": "skills/media/youtube-full/SKILL.md",
+      "version": "1.6.2",
+      "author": "",
+      "license": "",
+      "tags": [],
+      "files": 3,
+      "bytes": 23614,
+      "dirs": [
+        "references"
+      ]
+    }
+  ]
+}
